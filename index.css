@@ -1,0 +1,256 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f3f2ef;
+  color: #333;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo i {
+  font-size: 1.8rem;
+  color: #0a66c2;
+}
+
+.search-box {
+  background-color: #eef3f8;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  padding: 0.4rem 1rem;
+  width: 300px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: none;
+  margin-left: 0.5rem;
+  width: 100%;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+}
+
+.nav-icons i {
+  font-size: 1.3rem;
+  color: #666;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-icons i:hover {
+  color: #0a66c2;
+}
+
+/* ===== Main Layout ===== */
+.container {
+  display: grid;
+  grid-template-columns: 22% 50% 25%;
+  gap: 1.5rem;
+  padding: 1.5rem 2rem;
+}
+
+/* ===== Left Sidebar ===== */
+.sidebar {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
+}
+
+.sidebar h3 {
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+.sidebar p {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.5rem;
+  border-radius: 20px;
+  border: 1px solid #0a66c2;
+  color: #0a66c2;
+  background: transparent;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar button:hover {
+  background-color: #0a66c2;
+  color: #fff;
+}
+
+/* ===== Feed Section ===== */
+.feed {
+  background-color: transparent;
+}
+
+.post-box {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem;
+}
+
+.post-box input {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  padding: 0.7rem 1rem;
+  outline: none;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 0.8rem;
+}
+
+.post-actions div {
+  cursor: pointer;
+  color: #555;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.post-actions div:hover {
+  color: #0a66c2;
+}
+
+.post {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.post-header img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-position: center;
+}
+
+.post-header div h4 {
+  font-size: 1rem;
+}
+
+.post-header div p {
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.post img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 0.8rem;
+}
+
+.post-actions-bottom {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 1rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid #ddd;
+  color: #555;
+}
+
+.post-actions-bottom div {
+  cursor: pointer;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: 0.3s;
+}
+
+.post-actions-bottom div:hover {
+  color: #0a66c2;
+}
+
+/* ===== Right Sidebar ===== */
+.news {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.news h3 {
+  font-size: 1.1rem;
+  color: #0a66c2;
+  margin-bottom: 1rem;
+}
+
+.news ul {
+  list-style: none;
+}
+
+.news ul li {
+  margin-bottom: 0.7rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.news ul li span {
+  display: block;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+  .container {
+    grid-template-columns: 100%;
+  }
+}
